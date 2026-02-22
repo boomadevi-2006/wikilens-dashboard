@@ -1,0 +1,76 @@
+.wiki-search {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.wiki-search__control {
+  display: flex;
+}
+
+.wiki-search__input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #1f2937;
+  background: #0f1113;
+  color: #e6ffe6;
+  outline: none;
+}
+
+.wiki-search__input::placeholder {
+  color: #9be59b;
+}
+
+.wiki-search__content {
+  min-height: 120px;
+}
+
+.wiki-search__state {
+  padding: 12px;
+  border-radius: 8px;
+  background: #0f1113;
+  border: 1px dashed #0ea564;
+}
+
+.wiki-search__state--loading {
+  border-color: #22c55e;
+}
+
+.wiki-search__state--error {
+  border-color: #ef4444;
+}
+
+.wiki-search__message {
+  margin: 0;
+  color: #9be59b;
+}
+
+.wiki-search__results {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wiki-search__result {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #213547;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.wiki-search__title {
+  margin: 0 0 4px 0;
+  font-size: 1rem;
+  color: #0ea564;
+}
+
+.wiki-search__snippet {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #3f3f46;
+}
