@@ -1,6 +1,7 @@
 import WikiSearch from './components/WikiSearch/WikiSearch.jsx';
 import Accordion from './components/Accordion/Accordion.jsx';
 import LanguageDropdown from './components/LanguageDropdown/LanguageDropdown.jsx';
+import RealTimeCounter from './components/RealTimeCounter/RealTimeCounter.jsx';
 
 function App() {
   return (
@@ -25,7 +26,7 @@ function App() {
           </section>
           <section className="card">
             <h2>Real-Time Counter</h2>
-            <p>Placeholder</p>
+            <RealTimeCounter />
           </section>
         </div>
       </main>
