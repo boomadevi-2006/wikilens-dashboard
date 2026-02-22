@@ -1,0 +1,110 @@
+.wiki-search { display: flex; flex-direction: column; gap: 12px; position: relative; overflow: hidden; }
+.wiki-search__control { display: flex; gap: 8px; }
+.ws-input-wrap { position: relative; width: 100%; display: flex; gap: 8px; }
+
+.wiki-search__top { display: grid; grid-template-columns: 1fr; gap: 12px; align-items: start; }
+.wiki-search__btn {
+  padding: 12px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  font-weight: 600;
+  transition: background 160ms ease, box-shadow 160ms ease, color 160ms ease, border-color 160ms ease;
+  min-width: 104px;
+}
+.wiki-search__btn:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 10%, transparent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent); }
+.wiki-search__btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.wiki-search__input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--card-border);
+  background: var(--card-bg);
+  color: var(--card-fg);
+  outline: none;
+  transition: box-shadow 160ms ease, border-color 160ms ease;
+}
+.wiki-search__input::placeholder { color: var(--muted); }
+.wiki-search__input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent);
+}
+
+.ws-history {
+  position: absolute; top: calc(100% + 6px); left: 0; right: 0;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px var(--shadow);
+  padding: 8px;
+  z-index: 10;
+  animation: wsHistFade 200ms ease both;
+}
+.ws-history__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; color: var(--muted); }
+.ws-history__clear {
+  background: transparent; border: 1px solid var(--card-border); color: var(--accent-muted); border-radius: 8px; padding: 4px 8px; cursor: pointer;
+}
+.ws-history__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.ws-history__item {
+  width: 100%; text-align: left; background: var(--card-bg); color: var(--card-fg); border: 1px solid var(--card-border);
+  padding: 8px 10px; border-radius: 8px; cursor: pointer; transition: box-shadow 160ms ease, border-color 160ms ease;
+}
+.ws-history__item:hover { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent); }
+@keyframes wsHistFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+/* removed internal lang/theming controls */
+
+.wiki-search__content { min-height: 120px; max-height: 420px; overflow: auto; overscroll-behavior: contain; padding-right: 2px; }
+
+/* language dropdown removed from this card */
+
+.wiki-search__state {
+  padding: 16px; border-radius: 12px; background: var(--card-bg); border: 1px dashed var(--accent); color: var(--muted);
+}
+.wiki-search__state--error { border-color: #ef4444; }
+
+.wiki-search__results {
+  list-style: none; padding: 0; margin: 0; display: grid; gap: 10px;
+}
+.wiki-search__results.ws-fade { animation: wsFade 200ms ease; }
+@keyframes wsFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+.wiki-search__result {
+  padding: 12px 14px; border-radius: 12px; background: var(--card-bg); color: var(--card-fg); border: 1px solid var(--card-border);
+  box-shadow: 0 2px 10px var(--shadow); transition: box-shadow 160ms ease, border-color 160ms ease;
+}
+.wiki-search__result:hover { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 20%, transparent); }
+.wiki-search__title { margin: 0 0 6px 0; font-size: 1rem; color: var(--accent); }
+.wiki-search__snippet { margin: 0; font-size: 0.95rem; color: var(--muted); }
+
+.ws-spinner {
+  width: 42px; height: 42px; border: 3px solid color-mix(in srgb, var(--accent) 20%, transparent); border-top-color: var(--accent); border-radius: 50%;
+  animation: wsSpin 900ms linear infinite; margin: 12px auto;
+}
+.ws-spinner.small { width: 28px; height: 28px; border-width: 3px; }
+@keyframes wsSpin { to { transform: rotate(360deg); } }
+.ws-loadmore { display: flex; justify-content: center; padding: 10px 0; }
+.ws-sentinel { width: 100%; height: 1px; }
+.ws-end { text-align: center; color: var(--muted); padding: 8px 0; }
+
+/* Scrollbar within local dropdowns */
+.wiki-search *::-webkit-scrollbar { width: 10px; height: 10px; }
+.wiki-search *::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--accent) 25%, #666); border-radius: 10px; border: 2px solid var(--card-bg); }
+.wiki-search *::-webkit-scrollbar-thumb:hover { background: color-mix(in srgb, var(--accent) 35%, #555); }
+.wiki-search *::-webkit-scrollbar-track { background: var(--bg); }
+
+/* Theme variants driven by document [data-theme] variables – no component-level toggles needed */
+
+/* Override LanguageDropdown to dark card style inside WikiSearch */
+.wiki-search .ld-trigger { background: var(--card-bg); color: var(--card-fg); border-color: var(--card-border); }
+.wiki-search .ld-menu { background: var(--card-bg); border-color: var(--card-border); }
+.wiki-search .ld-option { color: var(--card-fg); }
+.wiki-search .ld-option[data-selected="true"] { background: color-mix(in srgb, var(--accent) 7%, transparent); outline-color: var(--accent); }
+.wiki-search .ld-check { color: var(--accent); }
+
+@media (max-width: 768px) {
+  .wiki-search__top { grid-template-columns: 1fr; }
+  .wiki-search__control { flex-direction: column; }
+}
