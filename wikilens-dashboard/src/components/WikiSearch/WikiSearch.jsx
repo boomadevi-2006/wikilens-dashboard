@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useDebounce } from '../../hooks/useDebounce';
+import { useLanguage } from '../../context/languageContext.js';
 import './WikiSearch.css';
 
 function WikiSearch() {
@@ -8,6 +9,7 @@ function WikiSearch() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
   const debouncedQuery = useDebounce(query, 400);
+  const { lang } = useLanguage();
 
   useEffect(() => {
     const q = debouncedQuery?.trim();
@@ -24,7 +26,8 @@ function WikiSearch() {
       origin: '*',
       srlimit: '10',
     });
-    const url = `https://en.wikipedia.org/w/api.php?${params.toString()}`;
+    const host = `${lang || 'en'}.wikipedia.org`;
+    const url = `https://${host}/w/api.php?${params.toString()}`;
 
     Promise.resolve().then(() => {
       setLoading(true);
@@ -52,7 +55,7 @@ function WikiSearch() {
     return () => {
       controller.abort();
     };
-  }, [debouncedQuery]);
+  }, [debouncedQuery, lang]);
 
   return (
     <div className="wiki-search">
