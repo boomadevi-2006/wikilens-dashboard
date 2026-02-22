@@ -1,33 +1,33 @@
 const faqData = [
   {
-    id: 'faq-1',
-    question: 'What is WikiLens?',
+    id: 'react-1',
+    question: 'What is React?',
     answer:
-      'WikiLens is a multi-widget React dashboard showcasing search, UI patterns, and responsive design.',
+      "React is a JavaScript library for building user interfaces. It lets you create reusable UI components that update efficiently when your data changes. Created by Facebook, it's maintained by Meta and a large community.",
   },
   {
-    id: 'faq-2',
-    question: 'How does the Wikipedia search work?',
+    id: 'react-2',
+    question: 'What are React Hooks?',
     answer:
-      'It queries the MediaWiki API and displays highlighted snippets with links to the full articles.',
+      'Hooks are functions that let you use state and other React features in functional components. The most common are useState (for state), useEffect (for side effects), and useRef (for DOM references). Introduced in React 16.8.',
   },
   {
-    id: 'faq-3',
-    question: 'Which technologies are used?',
+    id: 'react-3',
+    question: "What’s the difference between state and props?",
     answer:
-      'The dashboard uses React with Vite, pure CSS for styling, and the MediaWiki API for data.',
+      'Props are data passed FROM a parent TO a child component — they are read-only. State is data managed WITHIN a component — it can be changed using useState. When state changes, the component re-renders.',
   },
   {
-    id: 'faq-4',
-    question: 'Is this mobile friendly?',
+    id: 'react-4',
+    question: 'What is JSX?',
     answer:
-      'Yes. The grid collapses to a single column on small screens and uses flexible card layouts.',
+      'JSX stands for JavaScript XML. It lets you write HTML-like code inside JavaScript. Behind the scenes, JSX is converted to React.createElement() calls by the bundler.',
   },
   {
-    id: 'faq-5',
-    question: 'Can I extend the widgets?',
+    id: 'react-5',
+    question: 'Why do lists need keys?',
     answer:
-      'Yes. Each widget is modular. Add logic or new components while reusing existing patterns.',
+      'Keys help React identify which items changed, were added, or removed. Without keys, React re-renders every item. With unique keys, React only updates what actually changed — making the app faster.',
   },
 ];
 
