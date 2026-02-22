@@ -1,3 +1,4 @@
+
 # 🌿 WikiLens Dashboard
 
 A modern multi-widget React dashboard featuring Wikipedia search, Accordion FAQ, Language Dropdown, and Real-Time Counter with Dark/Light theme support.
