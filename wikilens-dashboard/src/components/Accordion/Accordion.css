@@ -1,0 +1,68 @@
+.accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.acc-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #213547;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.acc-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 14px;
+  background: #ffffff;
+  color: #213547;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  appearance: none;
+  text-align: left;
+}
+
+.acc-title {
+  font-size: 1rem;
+  margin: 0;
+  color: #213547;
+  text-align: left;
+}
+
+.acc-arrow {
+  transition: transform 200ms ease;
+  color: #0ea564;
+}
+
+.acc-item.active .acc-header {
+  background: #f0fff4;
+  border-bottom: 1px solid #bbf7d0;
+  color: #0ea564;
+}
+
+.acc-item.active .acc-arrow {
+  transform: rotate(90deg);
+}
+
+.acc-panel {
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 260ms ease;
+  background: #ffffff;
+}
+
+.acc-panel-inner {
+  padding: 0 14px 12px 14px;
+  color: #3f3f46;
+}
+
+.acc-item.active .acc-panel {
+  max-height: 500px;
+}

@@ -1,4 +1,5 @@
 import WikiSearch from './components/WikiSearch/WikiSearch.jsx';
+import Accordion from './components/Accordion/Accordion.jsx';
 
 function App() {
   return (
@@ -15,7 +16,7 @@ function App() {
           </section>
           <section className="card">
             <h2>Accordion FAQ</h2>
-            <p>Placeholder</p>
+            <Accordion />
           </section>
           <section className="card">
             <h2>Language Dropdown</h2>
