@@ -18,17 +18,11 @@ A modern multi-widget React dashboard featuring Wikipedia search, Accordion FAQ,
 
 ## 🖼 Screenshots
 
-### 🌙 Dark Mode
+## 🌙 Dark Mode
+![Dark Mode](screenshots/dark-mode.png)
 
-![Dark Mode](./screenshots/dark-mode.png)
-
----
-
-### ☀️ Light Mode
-
-![Light Mode](./screenshots/light-mode.png)
-
----
+## ☀️ Light Mode
+![Light Mode](screenshots/light-mode.png)
 
 ## 🛠 Tech Stack
 
