@@ -1,7 +1,12 @@
-
 # 🌿 WikiLens Dashboard
 
 A modern multi-widget React dashboard featuring Wikipedia search, Accordion FAQ, Language Dropdown, and Real-Time Counter with Dark/Light theme support.
+
+---
+
+## 🚀 Live Demo
+
+Check out the live site here: [WikiLens Dashboard](https://wikilens-dashboard.vercel.app/)
 
 ---
 
@@ -25,6 +30,8 @@ A modern multi-widget React dashboard featuring Wikipedia search, Accordion FAQ,
 ## ☀️ Light Mode
 ![Light Mode](screenshots/light-mode.png)
 
+---
+
 ## 🛠 Tech Stack
 
 - React (Vite)
@@ -32,5 +39,3 @@ A modern multi-widget React dashboard featuring Wikipedia search, Accordion FAQ,
 - Custom Hooks (Debounce, Click Outside)
 - CSS (Modern UI with transitions)
 - Wikipedia Public API
-
----
