@@ -1,16 +1,41 @@
-# React + Vite
+# 🌿 WikiLens Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern multi-widget React dashboard featuring Wikipedia search, Accordion FAQ, Language Dropdown, and Real-Time Counter with Dark/Light theme support.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Features
 
-## React Compiler
+- 🔍 Wikipedia Search (with infinite scroll & smooth fade animation)
+- 📚 Accordion FAQ
+- 🌍 Language Dropdown (inside card layout)
+- ⏱ Real-Time Counter (Start / Stop / Reset / Speed / Step control)
+- 🌗 Dark & Light Mode Toggle (Green button - top right corner)
+- 🕘 Recent Search History
+- 📱 Fully Responsive Design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🖼 Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### 🌙 Dark Mode
+
+![Dark Mode](./screenshots/dark-mode.png)
+
+---
+
+### ☀️ Light Mode
+
+![Light Mode](./screenshots/light-mode.png)
+
+---
+
+## 🛠 Tech Stack
+
+- React (Vite)
+- Context API (Theme Management)
+- Custom Hooks (Debounce, Click Outside)
+- CSS (Modern UI with transitions)
+- Wikipedia Public API
+
+---

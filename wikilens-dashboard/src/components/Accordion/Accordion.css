@@ -5,11 +5,11 @@
 }
 
 .acc-item {
-  border: 1px solid #e5e7eb;
+  border: 1px solid var(--card-border);
   border-radius: 10px;
-  background: #ffffff;
-  color: #213547;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  background: var(--card-bg);
+  color: var(--card-fg);
+  box-shadow: 0 2px 8px var(--shadow);
   overflow: hidden;
 }
 
@@ -20,8 +20,8 @@
   justify-content: space-between;
   gap: 8px;
   padding: 12px 14px;
-  background: #ffffff;
-  color: #213547;
+  background: var(--card-bg);
+  color: var(--card-fg);
   font-weight: 600;
   border: none;
   cursor: pointer;
@@ -32,37 +32,43 @@
 .acc-title {
   font-size: 1rem;
   margin: 0;
-  color: #213547;
+  color: var(--card-fg);
   text-align: left;
 }
 
 .acc-arrow {
   transition: transform 200ms ease;
-  color: #0ea564;
+  color: var(--accent-muted);
 }
 
 .acc-item.active .acc-header {
-  background: #f0fff4;
-  border-bottom: 1px solid #bbf7d0;
-  color: #0ea564;
+  background: color-mix(in oklab, var(--accent) 8%, transparent);
+  border-bottom: 1px solid var(--accent);
+  color: var(--accent-muted);
 }
 
 .acc-item.active .acc-arrow {
-  transform: rotate(90deg);
+  transform: rotate(180deg);
 }
 
 .acc-panel {
   overflow: hidden;
   max-height: 0;
   transition: max-height 260ms ease;
-  background: #ffffff;
+  background: var(--card-bg);
 }
 
 .acc-panel-inner {
   padding: 0 14px 12px 14px;
-  color: #3f3f46;
+  color: var(--muted);
 }
 
 .acc-item.active .acc-panel {
   max-height: 500px;
+}
+
+/* Subtle active elevation and border emphasis */
+.acc-item.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 14%, transparent), 0 6px 18px var(--shadow);
 }

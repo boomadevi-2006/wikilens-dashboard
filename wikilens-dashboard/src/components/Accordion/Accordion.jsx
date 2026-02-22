@@ -27,7 +27,7 @@ function Accordion() {
               onClick={() => toggle(item.id)}
             >
               <h4 className="acc-title">{item.question}</h4>
-              <span className="acc-arrow" aria-hidden="true">›</span>
+              <span className="acc-arrow" aria-hidden="true">▾</span>
             </button>
             <div id={`${item.id}-panel`} className="acc-panel">
               <div className="acc-panel-inner">
