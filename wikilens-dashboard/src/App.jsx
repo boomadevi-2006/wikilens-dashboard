@@ -1,3 +1,5 @@
+import WikiSearch from './components/WikiSearch/WikiSearch.jsx';
+
 function App() {
   return (
     <div className="app">
@@ -9,7 +11,7 @@ function App() {
         <div className="grid">
           <section className="card">
             <h2>Wikipedia Search</h2>
-            <p>Placeholder</p>
+            <WikiSearch />
           </section>
           <section className="card">
             <h2>Accordion FAQ</h2>
